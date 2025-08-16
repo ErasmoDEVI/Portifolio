@@ -1,0 +1,162 @@
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Erasmo Alves</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #0d6efd;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+    nav {
+      margin-top: 1rem;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .sobre {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+    .sobre h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .projetos h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 1rem;
+    }
+    .card-body h3 {
+      margin-bottom: 0.5rem;
+    }
+    .card-body p {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+    .card-body a {
+      display: inline-block;
+      background: #0d6efd;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .card-body a:hover {
+      background: #084298;
+    }
+    footer {
+      background: #0d6efd;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Erasmo Alves</h1>
+    <p>Desenvolvedor Front-End Júnior</p>
+    <nav>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre" class="sobre">
+    <h2>Sobre mim</h2>
+    <p>Sou <strong>Erasmo</strong>, tenho 22 anos e estou em <strong>transição de carreira</strong> para a área de desenvolvimento web. Apesar de ainda não ter experiência profissional como programador, possuo sólida base em <strong>HTML, CSS e JavaScript</strong>, além de conhecimentos em <strong>Git e GitHub</strong>. Sou uma pessoa <strong>comunicativa, responsável, dedicada e esforçada</strong>, sempre em busca de aprendizado e evolução constante. Meu objetivo é contribuir com soluções criativas e eficientes, agregando valor aos projetos e crescendo junto com a equipe.</p>
+  </section>
+
+  <section id="projetos" class="projetos">
+    <h2>Projetos</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="./img/site apple 1.png" alt="Projeto iPhone">
+        <div class="card-body">
+          <h3>Site iPhone Replica</h3>
+          <p>Réplica do site da Apple feita em HTML, CSS e JS. Possui botões para trocar o modelo e a cor do telefone.</p>
+          <a href="https://erasmodevi.github.io/site-iphone/" target="_blank">Ver Projeto</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./img/conversor 1.png" alt="Conversor de Moedas">
+        <div class="card-body">
+          <h3>Conversor de Moedas</h3>
+          <p>Ferramenta que converte Real em Dólar ou Euro. Desenvolvida com HTML, CSS e JS com formatação de moeda.</p>
+          <a href="https://erasmodevi.github.io/CONVERSOR-DE-MOEDA/" target="_blank">Ver Projeto</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./img/jokenpo 1.png" alt="Jogo Jokenpô">
+        <div class="card-body">
+          <h3>Jogo Jokenpô</h3>
+          <p>Clássico jogo de Pedra, Papel e Tesoura contra o computador. Usa lógica em JS para gerar respostas e placar.</p>
+          <a href="https://erasmodevi.github.io/jokenp-/" target="_blank">Ver Projeto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <p>📧 mogomo350@gmail.com | 🌐 <a href="https://github.com/erasmodevi" target="_blank" style="color:#fff;">GitHub</a> | 💼 <a href="https://www.linkedin.com/in/erasmo-alves-gomes" style="color:#fff;">LinkedIn</a></p>
+    <p>&copy; 2025 - Desenvolvido por Erasmo Alves</p>
+  </footer>
+</body>
+</html>
